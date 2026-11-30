@@ -8,7 +8,7 @@ public abstract class Car extends Vehicle{
 		super(carNumber, weight, height);
 	}
 	
-	public boolean inCompact() {
+	public boolean isCompact() {
 		return getWeight() <= COMPACT_WEIGHT
 				&& getHeight() <= COMPACT_HEIGHT;
 	}
