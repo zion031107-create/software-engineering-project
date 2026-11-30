@@ -1,23 +1,27 @@
 package main;
 
-public abstract class Car extends Vehicle{
-	private static final double COMPACT_WEIGHT = 1000.0;
-    private static final double COMPACT_HEIGHT = 2.0;
-    
-	public Car(String carNumber, double weight, double height) {
-		super(carNumber, weight, height);
-	}
-	
+public class Car extends Vehicle {
 
-	public boolean isCompact() {
-		return getWeight() <= COMPACT_WEIGHT
-				&& getHeight() <= COMPACT_HEIGHT;
-	}
-	public boolean inCompact() {
-		return getWeight() <= COMPACT_WEIGHT && getHeight() <= COMPACT_HEIGHT;
+    private final int seatCapacity;
 
-	}
-	
-	public abstract boolean isElectric();
-	
+    public Car(String carNumber, double height, int seatCapacity) {
+
+        super(carNumber, height);
+
+        if (seatCapacity < 1) {
+            throw new IllegalArgumentException("승차 정원은 1 이상이어야 합니다.");
+            
+        }
+
+        this.seatCapacity = seatCapacity;
+    }
+
+    public int getSeatCapacity() {
+        return seatCapacity;
+    }
+
+    @Override
+    public String getVehicleType() {
+        return "승용차";
+    }
 }
