@@ -74,7 +74,7 @@ public class ParkingConsole {
         }
 
         System.out.print("차량번호: ");
-        String carNumber = scan.nextLine().trim();
+        String carNumber = scan.nextLine().replaceAll("\\s+", "");
 
         if (carNumber.isEmpty()) {
             System.out.println("차량번호를 입력해주세요.");
@@ -216,7 +216,7 @@ public class ParkingConsole {
         System.out.println(LINE);
 
         System.out.print("차량번호: ");
-        String carNumber = scan.nextLine().trim();
+        String carNumber = scan.nextLine().replaceAll("\\s+", "");
         if (carNumber.isEmpty()) {
             System.out.println("차량번호를 입력해주세요.");
             return;
@@ -310,7 +310,7 @@ public class ParkingConsole {
                 System.out.print("이름: ");
                 String name = scan.nextLine().trim();
                 System.out.print("등록 차량번호: ");
-                String carNumber = scan.nextLine().trim();
+                String carNumber = scan.nextLine().replaceAll("\\s+", "");
 
                 if (employeeId.isEmpty() || name.isEmpty() || carNumber.isEmpty()) {
                     System.out.println("모든 항목을 입력해주세요.");
@@ -413,7 +413,7 @@ public class ParkingConsole {
         System.out.println("주차 차량 검색");
         System.out.println(LINE);
         System.out.print("차량번호: ");
-        String carNumber = scan.nextLine().trim();
+        String carNumber = scan.nextLine().replaceAll("\\s+", "");
 
         if (carNumber.isEmpty()) {
             System.out.println("차량번호를 입력해주세요.");
