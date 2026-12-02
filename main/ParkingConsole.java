@@ -192,12 +192,19 @@ public class ParkingConsole {
             System.out.println(LINE);
             System.out.println(result.getMessage());
 
-            if (result.isSuccess()) {
-                System.out.println("차량번호: " + vehicle.getCarNumber());
-                System.out.println("주차 공간: " + spotId);
-                System.out.println("남은 주차 공간: " + parkingLot.getAvailableSpots());
-            }
-            System.out.println(LINE);
+
+			if (result.isSuccess()) {
+			    System.out.println("차량번호: " + vehicle.getCarNumber());
+			    System.out.println("주차 공간: " + result.getSpotId());
+			    System.out.println("이용자 유형: "
+			            + (result.getUserType() == UserType.EMPLOYEE
+			                    ? "임직원" : "외부인"));
+			    System.out.println("남은 주차 공간: "
+			            + parkingLot.getAvailableSpots());
+			}
+			
+			System.out.println(LINE);
+
 
         } catch (NumberFormatException e) {
             System.out.println("숫자 입력이 올바르지 않습니다.");
