@@ -179,10 +179,6 @@ public class ParkingConsole {
                 System.out.println("입차를 취소했습니다.");
                 return;
             }
-            if (!availableSpots.contains(spotId)) {
-                System.out.println("선택할 수 없는 주차 공간입니다.");
-                return;
-            }
 
             // 실제 차량 입차 처리
             EntryResult result = parkingLot.enterVehicle(vehicle, entryDate, entryTime, spotId);
@@ -319,10 +315,6 @@ public class ParkingConsole {
                 System.out.print("등록 차량번호: ");
                 String carNumber = scan.nextLine().replaceAll("\\s+", "");
 
-                if (employeeId.isEmpty() || name.isEmpty() || carNumber.isEmpty()) {
-                    System.out.println("모든 항목을 입력해주세요.");
-                    continue;
-                }
 
                 try {
                     Employee employee = new Employee(employeeId, name, carNumber);
