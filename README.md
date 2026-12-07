@@ -85,12 +85,16 @@ GitHub를 통해 코드를 공유하고 개별 구현 기능을 통합한다. �
 ### Eclipse에서 실행
 
 1. 저장소를 내려받는다.
-```
+
+   ```bash
    git clone https://github.com/zion031107-create/software-engineering-project.git
-```
-2. Eclipse에서 `File → Import → General → Existing Projects into Workspace`를 선택하고 내려받은 폴더를 지정한다.
-3. 한글이 깨져 보이면 프로젝트 우클릭 → `Properties → Resource → Text file encoding`을 `UTF-8`로 설정한다.
-4. `main/ParkingConsole.java`를 열고 `Run As → Java Application`으로 실행한다.
+   ```
+
+2. Eclipse를 실행하고 `File → New → Java Project`에서 새 Java 프로젝트를 생성한다.
+3. 생성한 프로젝트의 `src` 폴더에 `main` 패키지를 생성한다.
+4. 내려받은 저장소의 `main` 폴더에 있는 `.java` 파일들을 새로 만든 `main` 패키지에 복사한다.
+5. 한글이 깨져 보이면 프로젝트 우클릭 → `Properties → Resource → Text file encoding`을 `UTF-8`로 설정한다.
+6. `ParkingConsole.java`를 열고 `Run As → Java Application`으로 실행한다.
 
 ### 명령 프롬프트에서 실행
 
